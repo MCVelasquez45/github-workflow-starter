@@ -383,9 +383,4 @@ Educator • Developer • Founder of Vector Square Coding
 This guide is free to use, modify, and share for educational purposes.
 If you share it publicly, please credit the original author.
 
-⸻
 
-
----
-
-Do you want me to now **commit & push this README.md into your `gitlab-workflow-starter` repo** so your students can access it right away? That way, they can just clone and start following it.
